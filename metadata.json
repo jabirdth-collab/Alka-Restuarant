@@ -1,0 +1,6 @@
+{
+  "name": "Alka Restaurant & Banquet Hall",
+  "description": "Perfect Venue For Dining, Birthday Parties & Family Celebrations in Dighwa Dubauli, Bihar. Luxury dining, spacious banquet hall, and premium event decorations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

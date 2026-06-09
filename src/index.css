@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #d4af37;
+  --color-gold-light: #f3e5ab;
+  --color-gold-dark: #aa8410;
+  --color-charcoal-dark: #07080a;
+  --color-charcoal: #0e1116;
+  --color-charcoal-light: #161b22;
+  --color-charcoal-border: #21262d;
+
+  --font-display: "Cinzel", "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", Courier, monospace;
+}
+
+/* Custom Scrollbar and Selection Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #07080a;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aa8410;
+}
+
+::selection {
+  background-color: #d4af37;
+  color: #07080a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.font-gradient-gold {
+  background: linear-gradient(135deg, #f3e5ab 0%, #d4af37 50%, #aa8410 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
